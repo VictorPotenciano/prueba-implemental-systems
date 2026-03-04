@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Prueba Implemental Systems
 
-## Getting Started
+## Cómo empezar
 
-First, run the development server:
+Primero instalar las dependencias necesarias con:
+
+```bash
+npm install
+```
+
+Segundo, ejecuta el servidor de desarrollo:
 
 ```bash
 npm run dev
-# or
+# o
 yarn dev
-# or
+# o
 pnpm dev
-# or
+# o
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre [http://localhost:3000](http://localhost:3000) en tu navegador para ver el resultado.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Funcionalidades del proyecto
 
-## Learn More
+### Crear grupos
 
-To learn more about Next.js, take a look at the following resources:
+Al pulsar el botón **"Crear grupo"**, se genera un nuevo grupo en el tablero. Los grupos sirven como contenedores visuales para organizar las tarjetas.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Crear tarjetas
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Al pulsar el botón **"Crear tarjeta"**, se añade una nueva tarjeta al tablero. Las tarjetas representan elementos individuales que pueden conectarse entre sí.
 
-## Deploy on Vercel
+### Crear conexiones
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Para establecer una conexión entre dos tarjetas, primero pulsa sobre una tarjeta del **lado izquierdo** y luego sobre una tarjeta del **lado derecho**. Esto crea una línea visual que representa la relación entre ambas.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Eliminar conexiones
+
+Para eliminar una conexión existente, simplemente pulsa sobre la **línea** que une las dos tarjetas. La conexión se eliminará de forma inmediata.
+
+### Eliminación en cascada
+
+Cuando se elimina un **grupo** o una **tarjeta**, todas las conexiones asociadas a ese elemento también se eliminan automáticamente.
+
